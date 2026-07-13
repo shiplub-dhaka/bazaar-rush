@@ -550,13 +550,8 @@ function App() {
     else if (tab === "profile") content = React.createElement(ProfileScreen, { onLogout: () => setScreen("login") });
   }
 
-  return React.createElement("div", { style: { display: "flex", justifyContent: "center", padding: "20px 0" } },
-    React.createElement("div", { style: { width: 375, background: BG, borderRadius: 50, overflow: "hidden", boxShadow: "0 24px 64px rgba(0,0,0,0.22)", display: "flex", flexDirection: "column", border: "9px solid #1C1C1E", height: 780 } },
-      React.createElement("div", { style: { background: isGreen ? P : "#fff", padding: "10px 22px", display: "flex", justifyContent: "space-between", alignItems: "center", flexShrink: 0 } },
-        React.createElement("span", { style: { fontSize: 12, fontWeight: 700, color: isGreen ? "#fff" : "#1A2420" } }, "9:41"),
-        React.createElement("div", { style: { width: 90, height: 20, background: isGreen ? "rgba(255,255,255,0.25)" : "#1C1C1E", borderRadius: 99, display: "flex", alignItems: "center", justifyContent: "center" } },
-          React.createElement("div", { style: { width: 54, height: 10, background: isGreen ? "rgba(255,255,255,0.5)" : "#444", borderRadius: 99 } })),
-        React.createElement("span", { style: { fontSize: 11, color: isGreen ? "rgba(255,255,255,0.9)" : "#1A2420" } }, "⚡ 100%")),
+  return React.createElement("div", { style: { display: "flex", justifyContent: "center", background: BG, height: "100vh" } },
+    React.createElement("div", { style: { width: "100%", maxWidth: 480, background: BG, display: "flex", flexDirection: "column", height: "100%" } },
       React.createElement("div", { style: { flex: 1, overflow: "hidden", display: "flex", flexDirection: "column", position: "relative" } },
         toast && React.createElement("div", { style: { position: "absolute", top: 8, left: 10, right: 10, background: P, borderRadius: 12, padding: "10px 14px", display: "flex", gap: 10, alignItems: "center", zIndex: 999, boxShadow: "0 4px 20px rgba(0,0,0,0.2)" } },
           React.createElement("span", { style: { fontSize: 20 } }, "✅"),
@@ -564,12 +559,11 @@ function App() {
             React.createElement("p", { style: { color: "#fff", fontWeight: 700, fontSize: 13, margin: 0 } }, "Order placed successfully!"),
             React.createElement("p", { style: { color: "rgba(255,255,255,0.82)", fontSize: 11, margin: 0 } }, "Wallet blocked — releases on pool confirmation"))),
         content),
-      screen === "main" && !showNotifs && !selPool && !selOrder && React.createElement(BottomNav, { tab, setTab, cc }),
-      React.createElement("div", { style: { height: 24, display: "flex", alignItems: "center", justifyContent: "center", background: "#fff", flexShrink: 0 } },
-        React.createElement("div", { style: { width: 120, height: 4, background: "rgba(0,0,0,0.12)", borderRadius: 99 } }))));
+      screen === "main" && !showNotifs && !selPool && !selOrder && React.createElement(BottomNav, { tab, setTab, cc })));
 }
 
 ReactDOM.render(React.createElement(App), document.getElementById("root"));
 </script>
 </body>
 </html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
